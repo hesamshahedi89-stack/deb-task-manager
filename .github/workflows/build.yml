@@ -56,6 +56,20 @@ jobs:
           prerelease: true
           files: deb-task-manager_*.deb
 
+      - name: Report success
+        if: success() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          {
+            echo "## PASSED"
+            echo "- date: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "- package: $(ls deb-task-manager_*.deb)"
+          } > BUILD-STATUS.md
+          git add BUILD-STATUS.md
+          git commit -m "ci: build passed" || true
+          git push || true
+
       - name: Report failure
         if: failure()
         run: |
