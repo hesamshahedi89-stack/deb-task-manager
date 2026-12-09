@@ -35,11 +35,16 @@ jobs:
           dpkg-deb --info ../*.deb
           dpkg-deb --contents ../*.deb
 
+      - name: Copy .deb into workspace
+        run: |
+          cp -v ../*.deb .
+          ls -lh *.deb
+
       - name: Upload .deb artifact
         uses: actions/upload-artifact@v4
         with:
           name: deb-task-manager
-          path: ../*.deb
+          path: deb-task-manager_*.deb
           if-no-files-found: error
 
       - name: Attach .deb to "build" release
@@ -49,7 +54,7 @@ jobs:
           tag_name: build
           name: Latest build
           prerelease: true
-          files: ../*.deb
+          files: deb-task-manager_*.deb
 
       - name: Report failure
         if: failure()
