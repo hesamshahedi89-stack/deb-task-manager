@@ -1,0 +1,4 @@
+task_manager.py usr/share/deb-task-manager/
+launcher/deb-task-manager usr/bin/
+data/deb-task-manager.desktop usr/share/applications/
+data/deb-task-manager.svg usr/share/icons/hicolor/scalable/apps/

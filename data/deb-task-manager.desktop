@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Deb Task Manager
+GenericName=System Monitor
+Comment=Task manager for Debian, similar to Windows Task Manager
+Exec=deb-task-manager
+Icon=deb-task-manager
+Categories=System;Utility;Monitor;
+Keywords=task;process;monitor;system;cpu;memory;
+Terminal=false
+StartupNotify=true

@@ -1,0 +1,3 @@
+#!/bin/sh
+# Launcher for Deb Task Manager
+exec python3 /usr/share/deb-task-manager/task_manager.py "$@"

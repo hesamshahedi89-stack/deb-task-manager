@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+debian/.debhelper/
+debian/deb-task-manager/
+debian/files
+debian/*.log
+debian/*.substvars
+debhelper-build-stamp
+..debhelper-*
+*.deb
+*.build
+*.buildinfo
+*.changes

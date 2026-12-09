@@ -1,0 +1,23 @@
+Source: deb-task-manager
+Section: utils
+Priority: optional
+Maintainer: HesamShahedi89 <hesamshahedi89-stack@users.noreply.github.com>
+Build-Depends:
+ debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/hesamshahedi89-stack/deb-task-manager
+Rules-Requires-Root: no
+
+Package: deb-task-manager
+Architecture: all
+Depends:
+ ${misc:Depends},
+ python3,
+ python3-gi,
+ gir1.2-gtk-3.0,
+ python3-psutil
+Description: Task manager for Debian, similar to Windows Task Manager
+ A GTK3 system monitor showing running processes with CPU and memory
+ usage, per-core performance graphs, and system information. Includes
+ an "End Task" button to terminate processes, in a look matching the
+ Linux desktop (GNOME/Adwaita).

@@ -1,0 +1,5 @@
+deb-task-manager (0.1.0) unstable; urgency=medium
+
+  * Initial release: processes, performance, and system tabs with GTK3.
+
+ -- HesamShahedi89 <hesamshahedi89-stack@users.noreply.github.com>  Tue, 09 Dec 2026 09:00:00 +0000
